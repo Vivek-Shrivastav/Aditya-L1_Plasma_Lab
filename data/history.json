@@ -1,22 +1,5 @@
 [
   {
-    "time": "2026-05-20T09:28:07.021132+00:00",
-    "run_id": "fb76d192",
-    "simulated": true,
-    "density": 2.77,
-    "velocity": 449.4,
-    "temperature": 11.7,
-    "B_mag": 4.42,
-    "Bz": -2.49,
-    "beta": 0.668,
-    "va_kms": 57.9,
-    "mach_a": 7.76,
-    "Pt_nPa": 0.005,
-    "Pb_nPa": 0.008,
-    "event_types": [],
-    "sw_regime": "Slow wind \u2014 coronal streamer belt"
-  },
-  {
     "time": "2026-05-20T14:57:37.034869+00:00",
     "run_id": "f03d347b",
     "simulated": true,
@@ -12509,6 +12492,23 @@
     "mach_a": 11.49,
     "Pt_nPa": 0.011,
     "Pb_nPa": 0.006,
+    "event_types": [],
+    "sw_regime": "Slow wind \u2014 coronal streamer belt"
+  },
+  {
+    "time": "2026-12-06T05:45:04.507358+00:00",
+    "run_id": "2d9eca9d",
+    "simulated": true,
+    "density": 4.69,
+    "velocity": 413.6,
+    "temperature": 8.84,
+    "B_mag": 5.83,
+    "Bz": 1.08,
+    "beta": 0.491,
+    "va_kms": 58.7,
+    "mach_a": 7.04,
+    "Pt_nPa": 0.007,
+    "Pb_nPa": 0.014,
     "event_types": [],
     "sw_regime": "Slow wind \u2014 coronal streamer belt"
   }
