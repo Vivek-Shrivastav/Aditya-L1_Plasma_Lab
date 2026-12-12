@@ -1,22 +1,5 @@
 [
   {
-    "time": "2026-05-22T19:41:21.183785+00:00",
-    "run_id": "cea76b63",
-    "simulated": true,
-    "density": 7.12,
-    "velocity": 435.9,
-    "temperature": 10.54,
-    "B_mag": 5.1,
-    "Bz": 4.49,
-    "beta": 1.162,
-    "va_kms": 41.7,
-    "mach_a": 10.46,
-    "Pt_nPa": 0.012,
-    "Pb_nPa": 0.01,
-    "event_types": [],
-    "sw_regime": "Intermediate / transitional wind"
-  },
-  {
     "time": "2026-05-23T02:46:41.638066+00:00",
     "run_id": "c7651f60",
     "simulated": true,
@@ -12509,6 +12492,23 @@
     "mach_a": 5.53,
     "Pt_nPa": 0.008,
     "Pb_nPa": 0.025,
+    "event_types": [],
+    "sw_regime": "Intermediate / transitional wind"
+  },
+  {
+    "time": "2026-12-12T05:03:30.794706+00:00",
+    "run_id": "3c0a644d",
+    "simulated": true,
+    "density": 6.34,
+    "velocity": 492.5,
+    "temperature": 10.51,
+    "B_mag": 7.22,
+    "Bz": 6.42,
+    "beta": 0.515,
+    "va_kms": 62.5,
+    "mach_a": 7.87,
+    "Pt_nPa": 0.011,
+    "Pb_nPa": 0.021,
     "event_types": [],
     "sw_regime": "Intermediate / transitional wind"
   }
